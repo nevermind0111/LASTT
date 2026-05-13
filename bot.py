@@ -19,7 +19,7 @@ from aiogram.types import (
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 from aiogram.client.default import DefaultBotProperties
 
-TOKEN = "8733448156:AAFkVO59emlRIazwOVXGewwK0UGeEb5SAos"
+TOKEN = "8733448156:AAGiP9Xz2zV_vGLZSiSHrrG9HXvdHImyQJw"
 WEBAPP_URL = os.getenv("WEBAPP_URL", "https://fitness-miniapp.onrender.com")
 ADMIN_IDS = [601663687]
 
